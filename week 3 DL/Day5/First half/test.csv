@@ -1,0 +1,140 @@
+text,category,priority,strat
+"dear support, i did not receive the verification email please help.",account,medium,account_medium
+"hi, do you have a public api whenever you have time. please help.",general,low,general_low
+"dear support, the promo code did not apply to my bill thanks in advance.",billing,medium,billing_medium
+"hey team, an item is missing from my package i need this fixed asap. can you look into this?",shipping,high,shipping_high
+"to whom it may concern, an item is missing from my package thanks in advance.",shipping,medium,shipping_medium
+"good morning, is there a mobile app available please help.",general,medium,general_medium
+"good morning, i get error 500 when uploading a file this is critical. let me know what to do.",technical,high,technical_high
+"hey team, i get error 500 when uploading a file thanks in advance.",technical,high,technical_high
+"hey team, sync keeps failing on my phone i need this fixed asap. thanks in advance.",technical,high,technical_high
+"hey team, i was billed after cancelling my plan my business is blocked. thanks in advance.",billing,high,billing_high
+"hi, my profile name is showing incorrectly my business is blocked. let me know what to do.",account,high,account_high
+"hey team, the website is very slow today this is urgent! thanks in advance.",technical,high,technical_high
+"hi, how do i update my billing address appreciate a quick reply.",billing,medium,billing_medium
+"hey team, do you offer student discounts just curious. let me know what to do.",general,low,general_low
+"hello, can i get a demo of the product whenever you have time. thanks in advance.",general,low,general_low
+"good morning, i want to change the delivery address",shipping,medium,shipping_medium
+"hello, i forgot my password and cannot reset it let me know what to do.",account,medium,account_medium
+"to whom it may concern, the order is marked delivered but i have nothing and also how do i delete my account let me know what to do.",shipping,medium,shipping_medium
+"good morning, the order is marked delivered but i have nothing and also i cannot enable two factor authentication thanks in advance.",shipping,medium,shipping_medium
+"hi, do you offer student discounts this is critical. can you look into this?",general,high,general_high
+"hello, i need a refund for last month's payment and also how do i contact the sales team thanks in advance.",billing,medium,billing_medium
+"hi, i cannot connect to the api can you look into this?",technical,low,technical_low
+"hello, sync keeps failing on my phone this is urgent!",technical,high,technical_high
+"hello, please merge my two accounts and also i need a refund for last month's payment thanks in advance.",account,medium,account_medium
+"good morning, i was charged twice for my subscription and also the app crashes when i open settings not urgent. please help.",billing,low,billing_low
+"hey team, i forgot my password and cannot reset it this is critical. please help.",account,high,account_high
+"dear support, i get error 500 when uploading a file can you look into this?",technical,medium,technical_medium
+"good morning, i see an unknown charge on my statement please help.",billing,medium,billing_medium
+"to whom it may concern, i forgot my password and cannot reset it no rush. please help.",account,low,account_low
+"hey team, i cannot connect to the api appreciate a quick reply.",technical,medium,technical_medium
+"dear support, my order has not arrived yet let me know what to do.",shipping,medium,shipping_medium
+"hi, my credit card was declined at renewal appreciate a quick reply.",billing,medium,billing_medium
+"hey team, where can i find the user guide let me know what to do.",general,medium,general_medium
+the app crashes when i open settings whenever you have time. appreciate a quick reply.,technical,low,technical_low
+"dear support, the website is very slow today this is critical. thanks in advance.",technical,high,technical_high
+"hey team, please merge my two accounts please help.",account,medium,account_medium
+"to whom it may concern, my profile name is showing incorrectly",account,medium,account_medium
+"good morning, is there a mobile app available and also my profile name is showing incorrectly thanks in advance.",general,low,general_low
+"to whom it may concern, i was billed after cancelling my plan i need this fixed asap. let me know what to do.",billing,high,billing_high
+"dear support, i want to change my email address thanks in advance.",account,high,account_high
+"hi, i see an unknown charge on my statement let me know what to do.",billing,medium,billing_medium
+"to whom it may concern, i cannot enable two factor authentication let me know what to do.",account,medium,account_medium
+"hey team, what are your support hours appreciate a quick reply.",general,low,general_low
+"dear support, i did not receive the verification email this is urgent! can you look into this?",account,high,account_high
+i cannot connect to the api and also my credit card was declined at renewal this is critical. let me know what to do.,technical,high,technical_high
+"hello, where can i find the user guide",general,medium,general_medium
+"hello, the app crashes when i open settings let me know what to do.",technical,medium,technical_medium
+"dear support, the delivery is two weeks late no rush. please help.",shipping,low,shipping_low
+"hi, i cannot connect to the api appreciate a quick reply.",technical,high,technical_high
+"hi, i see an unknown charge on my statement appreciate a quick reply.",billing,high,billing_high
+"good morning, do you offer student discounts thanks in advance.",general,medium,general_medium
+"hello, do you ship internationally please help.",general,low,general_low
+"good morning, the delivery is two weeks late can you look into this?",shipping,medium,shipping_medium
+"good morning, i cannot enable two factor authentication just curious. thanks in advance.",account,low,account_low
+"dear support, i received the wrong item my business is blocked. please help.",shipping,high,shipping_high
+"hey team, i need a refund for last month's payment and also how do i contact the sales team no rush. can you look into this?",billing,low,billing_low
+"hi, i want to change the delivery address",shipping,medium,shipping_medium
+"hello, i see an unknown charge on my statement can you look into this?",billing,high,billing_high
+"hi, i was charged twice for my subscription just curious. let me know what to do.",billing,low,billing_low
+"to whom it may concern, the promo code did not apply to my bill whenever you have time. let me know what to do.",billing,low,billing_low
+"hey team, i want to change my email address can you look into this?",account,medium,account_medium
+"dear support, do you ship internationally appreciate a quick reply.",general,medium,general_medium
+"to whom it may concern, is there a mobile app available",general,low,general_low
+"hi, where can i find the user guide thanks in advance.",general,low,general_low
+"hello, do you offer student discounts no rush. appreciate a quick reply.",general,low,general_low
+"good morning, an item is missing from my package and also my profile name is showing incorrectly i need this fixed asap. thanks in advance.",shipping,high,shipping_high
+"good morning, an item is missing from my package let me know what to do.",shipping,medium,shipping_medium
+my credit card was declined at renewal thanks in advance.,billing,high,billing_high
+"dear support, is there a mobile app available no rush. can you look into this?",general,low,general_low
+"hi, sync keeps failing on my phone",technical,medium,technical_medium
+"hi, where can i find the user guide and also i need a refund for last month's payment please help.",general,medium,general_medium
+"dear support, please merge my two accounts can you look into this?",account,medium,account_medium
+"hi, what are your support hours not urgent. appreciate a quick reply.",general,low,general_low
+"hey team, my profile name is showing incorrectly thanks in advance.",account,medium,account_medium
+"good morning, how do i contact the sales team appreciate a quick reply.",general,low,general_low
+"dear support, the app crashes when i open settings and also how do i contact the sales team this is critical.",technical,high,technical_high
+"good morning, how do i contact the sales team please help.",general,low,general_low
+do you have a public api and also i get error 500 when uploading a file just curious.,general,low,general_low
+"hey team, push notifications stopped working and also the order is marked delivered but i have nothing this is critical.",technical,high,technical_high
+"good morning, can i get a demo of the product and also i received the wrong item please help.",general,medium,general_medium
+how do i update my billing address thanks in advance.,billing,medium,billing_medium
+i was charged twice for my subscription i need this fixed asap. can you look into this?,billing,high,billing_high
+"good morning, an item is missing from my package my business is blocked. appreciate a quick reply.",shipping,high,shipping_high
+"hello, i received the wrong item i need this fixed asap. please help.",shipping,high,shipping_high
+"to whom it may concern, how do i delete my account appreciate a quick reply.",account,high,account_high
+i want to change my email address,account,low,account_low
+my account got locked after login attempts and also my package arrived damaged just curious. thanks in advance.,account,low,account_low
+"to whom it may concern, i did not receive the verification email and also the website is very slow today please help.",account,medium,account_medium
+"good morning, where can i find the user guide just curious. appreciate a quick reply.",general,low,general_low
+the order is marked delivered but i have nothing please help.,shipping,high,shipping_high
+"to whom it may concern, my order has not arrived yet let me know what to do.",shipping,high,shipping_high
+"to whom it may concern, my order has not arrived yet",shipping,medium,shipping_medium
+"to whom it may concern, the website is very slow today please help.",technical,medium,technical_medium
+sync keeps failing on my phone let me know what to do.,technical,medium,technical_medium
+"hey team, i get error 500 when uploading a file can you look into this?",technical,medium,technical_medium
+"dear support, the export to csv button does nothing can you look into this?",technical,medium,technical_medium
+"good morning, i forgot my password and cannot reset it",account,medium,account_medium
+"to whom it may concern, i want to change my email address and also i received the wrong item",account,medium,account_medium
+"good morning, i was charged twice for my subscription please help.",billing,high,billing_high
+"hi, i forgot my password and cannot reset it thanks in advance.",account,low,account_low
+"hello, i cannot enable two factor authentication let me know what to do.",account,medium,account_medium
+i get error 500 when uploading a file not urgent. please help.,technical,low,technical_low
+"hello, i need a refund for last month's payment not urgent.",billing,low,billing_low
+"hey team, what are your support hours my business is blocked. thanks in advance.",general,high,general_high
+"hello, the tracking number shows no updates",shipping,medium,shipping_medium
+"hello, my invoice shows the wrong amount let me know what to do.",billing,medium,billing_medium
+"good morning, the order is marked delivered but i have nothing not urgent. thanks in advance.",shipping,low,shipping_low
+"hey team, an item is missing from my package thanks in advance.",shipping,low,shipping_low
+"hi, my order has not arrived yet let me know what to do.",shipping,medium,shipping_medium
+i did not receive the verification email my business is blocked.,account,high,account_high
+"hello, is there a mobile app available appreciate a quick reply.",general,low,general_low
+"hi, the tracking number shows no updates thanks in advance.",shipping,medium,shipping_medium
+"hello, my profile name is showing incorrectly i need this fixed asap.",account,high,account_high
+"good morning, the dashboard is not loading and also where can i find the user guide i need this fixed asap. can you look into this?",technical,high,technical_high
+i received the wrong item please help.,shipping,medium,shipping_medium
+the dashboard is not loading let me know what to do.,technical,high,technical_high
+"to whom it may concern, my credit card was declined at renewal let me know what to do.",billing,medium,billing_medium
+"dear support, how do i delete my account my business is blocked.",account,high,account_high
+"good morning, the tracking number shows no updates appreciate a quick reply.",shipping,low,shipping_low
+my order has not arrived yet thanks in advance.,shipping,medium,shipping_medium
+"dear support, is there a mobile app available and also i received the wrong item appreciate a quick reply.",general,low,general_low
+"hello, an item is missing from my package thanks in advance.",shipping,medium,shipping_medium
+the promo code did not apply to my bill let me know what to do.,billing,medium,billing_medium
+"hey team, how do i delete my account let me know what to do.",account,medium,account_medium
+"dear support, what are your support hours no rush. please help.",general,low,general_low
+my credit card was declined at renewal can you look into this?,billing,medium,billing_medium
+"good morning, how do i update my billing address and also i cannot enable two factor authentication can you look into this?",billing,medium,billing_medium
+"hello, i need a refund for last month's payment thanks in advance.",billing,medium,billing_medium
+"hello, i get error 500 when uploading a file and also i want to change my email address please help.",technical,medium,technical_medium
+"dear support, i cannot connect to the api let me know what to do.",technical,medium,technical_medium
+"good morning, can i get a demo of the product just curious. let me know what to do.",general,low,general_low
+"hello, the export to csv button does nothing can you look into this?",technical,high,technical_high
+"hey team, is there a mobile app available just curious. let me know what to do.",general,low,general_low
+i need a refund for last month's payment thanks in advance.,billing,medium,billing_medium
+my order has not arrived yet and also i want to change my email address this is urgent! thanks in advance.,shipping,high,shipping_high
+"to whom it may concern, i was billed after cancelling my plan and also i get error 500 when uploading a file appreciate a quick reply.",billing,high,billing_high
+"hello, can i get a demo of the product and also i want to change my email address let me know what to do.",general,low,general_low
+"hi, the tracking number shows no updates please help.",shipping,medium,shipping_medium
+"hi, i want to change the delivery address this is urgent!",shipping,high,shipping_high
